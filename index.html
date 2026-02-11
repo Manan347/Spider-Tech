@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spider-Tech Gadget Store</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ea2a33",
+            "background-light": "#f8f6f6",
+            "background-dark": "#050505",
+            "neon-blue": "#00f2ff",
+            "spider-dark": "#1a0808",
+            "tech-primary": "#0d59f2",
+            "accent-red": "#ef4444",
+            "terminal-cyan": "#22d3ee",
+            "panel-dark": "#0a0e17",
+            "dashboard-red": "#ff0033",
+            "arsenal-blue": "#0066FF",
+            "arsenal-red": "#FF003C",
+            "settings-blue": "#1f68f9",
+            "settings-red": "#ff1a1a",
+            "checkout-red": "#d4111b",
+            "checkout-bg": "#0a0505",
+            "checkout-panel": "#160808",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk"]
+          },
+          borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px", "spider": "18px" },
+          backgroundImage: {
+            'web-mesh': "radial-gradient(circle at 2px 2px, rgba(31, 104, 249, 0.05) 1px, transparent 0)",
+            'web-pattern-dash': "url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30 Z' fill='none' stroke='%230d59f2' stroke-width='0.5' stroke-opacity='0.1'/%3E%3C/svg%3E\")",
+          }
+        },
+      },
+    }
+  </script>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
